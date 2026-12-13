@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:47:34-07:00",
+ "generated_at": "2026-12-13T05:47:32-07:00",
  "timezone": "America/Denver",
  "alarms": [
   {
@@ -23,11 +23,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Sat",
-   "blocks": []
-  },
   {
    "date": "2026-12-13",
    "weekday": "Sun",
@@ -546,6 +541,11 @@
   {
    "date": "2026-12-19",
    "weekday": "Sat",
+   "blocks": []
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
    "blocks": []
   }
  ]
