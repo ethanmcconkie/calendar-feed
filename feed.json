@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:47:32-07:00",
+ "generated_at": "2026-12-14T05:47:36-07:00",
  "timezone": "America/Denver",
  "alarms": [
   {
@@ -23,11 +23,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Sun",
-   "blocks": []
-  },
   {
    "date": "2026-12-14",
    "weekday": "Mon",
@@ -547,6 +542,44 @@
    "date": "2026-12-20",
    "weekday": "Sun",
    "blocks": []
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "blocks": [
+    {
+     "title": "Viajes",
+     "category": "rest",
+     "start": "9:00 AM",
+     "end": "9:30 AM",
+     "startMin": 540,
+     "minutes": 30
+    },
+    {
+     "title": "Work",
+     "category": "work",
+     "start": "9:45 AM",
+     "end": "6:30 PM",
+     "startMin": 585,
+     "minutes": 525
+    },
+    {
+     "title": "Wind down",
+     "category": "rest",
+     "start": "9:30 PM",
+     "end": "10:30 PM",
+     "startMin": 1290,
+     "minutes": 60
+    },
+    {
+     "title": "Bedtime",
+     "category": "rest",
+     "start": "10:30 PM",
+     "end": "11:00 PM",
+     "startMin": 1350,
+     "minutes": 30
+    }
+   ]
   }
  ]
 }
